@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>إبراهيم صفارنة | Ammon Building Materials</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        :root {
+            --primary-color: #f39c12; /* برتقالي مستوحى من الشعار */
+            --secondary-color: #2c3e50; /* أزرق داكن */
+            --bg-color: #f4f6f9;
+            --text-color: #333;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        .profile-card {
+            background: #fff;
+            width: 100%;
+            max-width: 400px;
+            padding: 0;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            text-align: center;
+            margin: 20px;
+            overflow: hidden;
+        }
+
+        /* تنسيق صورة الشعار */
+        .banner-img {
+            width: 100%;
+            height: auto;
+            border-bottom: 2px solid var(--primary-color);
+        }
+
+        .card-content {
+            padding: 20px 20px 30px;
+        }
+
+        h1 {
+            margin: 10px 0 0;
+            font-size: 1.6rem;
+            color: var(--secondary-color);
+        }
+
+        h2 {
+            margin: 5px 0 20px;
+            font-size: 1rem;
+            color: #7f8c8d;
+            font-weight: normal;
+        }
+
+        .bio {
+            font-size: 0.95rem;
+            color: #555;
+            margin-bottom: 25px;
+            line-height: 1.5;
+        }
+
+        .links-container {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .link-btn {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 12px 20px;
+            border-radius: 10px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1rem;
+            transition: all 0.3s ease;
+            position: relative;
+        }
+
+        .link-btn i {
+            position: absolute;
+            right: 20px;
+            font-size: 1.2rem;
+        }
+
+        /* ألوان الأزرار */
+        .btn-call { background-color: var(--secondary-color); color: #fff; }
+        .btn-whatsapp { background-color: #25D366; color: #fff; }
+        .btn-facebook { background-color: #1877F2; color: #fff; }
+        .btn-snapchat { background-color: #FFFC00; color: #000; }
+
+    </style>
+</head>
+<body>
+
+    <div class="profile-card">
+        <img src="ibrahim.png" alt="إبراهيم صفارنة Banner" class="banner-img">
+        
+        <div class="card-content">
+            <h1>إبراهيم صفارنة</h1>
+            <h2>Ammon Building Materials</h2>
+            
+            <p class="bio">
+                نقدم لكم أفضل الحلول في مجال مواد البناء والأدوات الاحترافية عالية الجودة التي تلبي كافة احتياجاتكم وتتحمل أشق ظروف العمل.
+            </p>
+
+            <div class="links-container">
+                <a href="tel:0797260102" class="link-btn btn-call">
+                    <i class="fas fa-phone-alt"></i>
+                    اتصال مباشر
+                </a>
+
+                <a href="https://wa.me/qr/T4YCNYRLJ4ESD1" target="_blank" class="link-btn btn-whatsapp">
+                    <i class="fab fa-whatsapp"></i>
+                    تواصل عبر واتساب
+                </a>
+
+                <a href="https://www.facebook.com/share/1C28qGBMGy/" target="_blank" class="link-btn btn-facebook">
+                    <i class="fab fa-facebook-f"></i>
+                    صفحة العمل
+                </a>
+
+                <a href="https://www.facebook.com/share/1ByTiUBMn2/" target="_blank" class="link-btn btn-facebook" style="background-color: #3b5998;">
+                    <i class="fas fa-user-circle"></i>
+                    الحساب الشخصي
+                </a>
+
+                <a href="https://www.snapchat.com/add/ibrahim_i5296?share_id=GllptEdHS-g&locale=ar-AE" target="_blank" class="link-btn btn-snapchat">
+                    <i class="fab fa-snapchat-ghost"></i>
+                    سناب شات
+                </a>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
